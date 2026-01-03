@@ -1,0 +1,16 @@
+# Core web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.0
+
+# Database ORM
+sqlalchemy==2.0.36
+
+# Data validation
+pydantic==2.9.2
+pydantic[email]
+
+# OpenAI SDK
+openai==1.54.4
+
+# Environment variable loading
+python-dotenv==1.0.1
